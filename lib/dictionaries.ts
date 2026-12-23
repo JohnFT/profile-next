@@ -80,6 +80,9 @@ export type Dictionary = {
     formEmail: string;
     formMessage: string;
     formSubmit: string;
+    formSending: string;
+    formSent: string;
+    formError: string;
     copyEmail: string;
     copied: string;
     connectLabel: string;
@@ -216,6 +219,9 @@ const en: Dictionary = {
     formEmail: "Email",
     formMessage: "Message",
     formSubmit: "Send message",
+    formSending: "Sending…",
+    formSent: "Message sent! I'll get back to you soon.",
+    formError: "The message couldn't be sent. Write to me at",
     copyEmail: "Copy email",
     copied: "Copied!",
     connectLabel: "Find me on",
@@ -356,6 +362,9 @@ const es: Dictionary = {
     formEmail: "Correo",
     formMessage: "Mensaje",
     formSubmit: "Enviar mensaje",
+    formSending: "Enviando…",
+    formSent: "¡Mensaje enviado! Te responderé pronto.",
+    formError: "No se pudo enviar el mensaje. Escríbeme a",
     copyEmail: "Copiar correo",
     copied: "¡Copiado!",
     connectLabel: "Encuéntrame en",
