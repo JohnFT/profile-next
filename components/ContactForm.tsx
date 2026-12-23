@@ -15,10 +15,17 @@ export default function ContactForm({ dict }: { dict: Dictionary }) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
+  // Honeypot: hidden from people, but bots that fill every field fill this one too.
+  const [website, setWebsite] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
 
   async function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (website) {
+      // Pretend it worked so the bot has no reason to retry; nothing is sent.
+      setStatus("sent");
+      return;
+    }
     setStatus("sending");
     try {
       const res = await fetch(FORM_ENDPOINT, {
@@ -31,6 +38,7 @@ export default function ContactForm({ dict }: { dict: Dictionary }) {
           _subject: `Portfolio contact from ${name}`,
           _replyto: email,
           _template: "table",
+          _honey: website,
         }),
       });
       const data = (await res.json().catch(() => ({}))) as { success?: string | boolean };
@@ -107,6 +115,18 @@ export default function ContactForm({ dict }: { dict: Dictionary }) {
           </span>
         )}
       </p>
+      <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
+        <label htmlFor="website">Website</label>
+        <input
+          id="website"
+          name="website"
+          type="text"
+          tabIndex={-1}
+          autoComplete="off"
+          value={website}
+          onChange={(e) => setWebsite(e.target.value)}
+        />
+      </div>
     </form>
   );
 }
