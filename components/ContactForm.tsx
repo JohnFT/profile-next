@@ -1,7 +1,12 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useState, type SubmitEvent } from "react";
 import type { Dictionary } from "@/lib/dictionaries";
+
+const EMAIL = "johnafonseca@gmail.com";
+// FormSubmit relays the form to EMAIL with no backend or API key. The first submission
+// sends an activation email to EMAIL; nothing is delivered until that link is clicked.
+const FORM_ENDPOINT = `https://formsubmit.co/ajax/${EMAIL}`;
 
 const inputClass =
   "w-full rounded-lg border border-white/10 bg-black/40 px-4 py-3 text-sm text-text placeholder:text-text-subtle outline-none transition-colors focus:border-accent";
@@ -10,12 +15,33 @@ export default function ContactForm({ dict }: { dict: Dictionary }) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
-    const subject = encodeURIComponent(`Portfolio contact from ${name}`);
-    const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
-    window.location.href = `mailto:johnafonseca@gmail.com?subject=${subject}&body=${body}`;
+    setStatus("sending");
+    try {
+      const res = await fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+          _subject: `Portfolio contact from ${name}`,
+          _replyto: email,
+          _template: "table",
+        }),
+      });
+      const data = (await res.json().catch(() => ({}))) as { success?: string | boolean };
+      if (!res.ok || String(data.success) !== "true") throw new Error("FormSubmit rejected the message");
+      setStatus("sent");
+      setName("");
+      setEmail("");
+      setMessage("");
+    } catch {
+      setStatus("error");
+    }
   }
 
   return (
@@ -64,10 +90,23 @@ export default function ContactForm({ dict }: { dict: Dictionary }) {
       </div>
       <button
         type="submit"
-        className="w-full rounded-lg bg-accent px-5 py-3 font-mono text-xs font-semibold tracking-wider text-on-accent uppercase transition-colors hover:bg-accent-hover"
+        disabled={status === "sending"}
+        data-umami-event="enviar-mensaje"
+        className="w-full rounded-lg bg-accent px-5 py-3 font-mono text-xs font-semibold tracking-wider text-on-accent uppercase transition-colors hover:bg-accent-hover disabled:cursor-wait disabled:opacity-60"
       >
-        {dict.mail.formSubmit}
+        {status === "sending" ? dict.mail.formSending : dict.mail.formSubmit}
       </button>
+      <p aria-live="polite" className="min-h-5 text-sm">
+        {status === "sent" && <span className="text-accent">{dict.mail.formSent}</span>}
+        {status === "error" && (
+          <span className="text-red-400">
+            {dict.mail.formError}{" "}
+            <a href={`mailto:${EMAIL}`} className="underline hover:text-accent">
+              {EMAIL}
+            </a>
+          </span>
+        )}
+      </p>
     </form>
   );
 }
