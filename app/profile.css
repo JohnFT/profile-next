@@ -369,7 +369,12 @@ nav .langswitch+#pause{margin-left:0}
 
 /* "Open to new opportunities" pill above the name (as in v1). */
 .portrait .opento{display:inline-flex;align-items:center;gap:8px;margin:0 0 6px;padding:5px 12px;border:1px solid #ffd98e55;border-radius:999px;background:#ffd98e10;font:11px/1.2 Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#ffd98e;white-space:nowrap}
-.portrait .opento i{width:7px;height:7px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 3px #3ddc8426;animation:opento 2.4s ease-in-out infinite}
-@keyframes opento{50%{box-shadow:0 0 0 6px #3ddc8400}}
+.portrait .opento i{position:relative;flex:0 0 6px;width:6px;height:6px;border-radius:50%;background:#ffd98e}
+.portrait .opento i:after{content:"";position:absolute;inset:0;border-radius:50%;background:#ffd98e;animation:opento-ping 1s cubic-bezier(0,0,.2,1) infinite}
+@keyframes opento-ping{75%,100%{transform:scale(2.6);opacity:0}}
+/* Green "online" dot on the photo, as in v1. */
+.portrait .pic{position:relative;display:inline-flex;flex:none;line-height:0}
+.portrait .pic .online{position:absolute;right:4%;bottom:4%;width:18%;height:18%;min-width:9px;min-height:9px;border-radius:50%;background:#3ddc84;border:2px solid #0d0d0e}
+@media(prefers-reduced-motion:reduce){.portrait .opento i:after{animation:none}}
 .portrait h1{margin-top:4px}
 @media(max-width:760px){.portrait .opento{font-size:9px;padding:4px 9px;gap:6px;margin-bottom:2px}}

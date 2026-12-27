@@ -45,7 +45,10 @@ export default function Story({ t }: { t: Content["hero"] }) {
         <div className="dust" />
         <div className="copy" ref={copy}>
           <div className="portrait">
-            <img src={asset("portrait.webp")} alt="" />
+            <span className="pic">
+              <img src={asset("portrait.webp")} alt="" />
+              <span className="online" aria-hidden="true" />
+            </span>
             <div>
               <p className="opento">
                 <i aria-hidden="true" />
