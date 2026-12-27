@@ -22,6 +22,7 @@ export const es: Content = {
     switchLang: "English",
   },
   hero: {
+    openTo: "Abierto a nuevas oportunidades",
     years: "12+ años",
     place: "Bogotá, Colombia",
     english: "Inglés B2",
@@ -39,7 +40,7 @@ export const es: Content = {
         job: "Engineering Manager · Ingeniero Full-Stack",
         period: "Perfil",
         summary:
-          "Lidero equipos de ingeniería y construyo software que crece con el negocio. Participo desde la primera decisión de producto hasta producción: escribo código, defino la arquitectura y ayudo a crecer a los ingenieros.",
+          "Más de 12 años transformando ideas en software y liderando equipos de alto rendimiento en entornos front-end y full-stack. Participo desde la primera decisión de producto hasta producción: escribo código, defino la arquitectura y ayudo a crecer a los ingenieros.",
         metricLabel: "Errores en producción y hotfixes",
         metric: "−50%",
         target: "cases",

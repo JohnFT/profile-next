@@ -366,3 +366,10 @@ nav .langswitch+#pause{margin-left:0}
 @media (max-width:1000px){#impact .imp{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){#impact{padding:44px 16px 48px}#impact .imp{gap:10px}#impact .imp>article{padding:16px 14px 18px;gap:10px;border-radius:13px}#impact .imp>article:before{left:14px;right:14px}#impact .val strong{font-size:31px}#impact .val s{font-size:13px}#impact .lbl{font-size:13px}#impact .ctx{font-size:10px}#impact .imphead{font-size:10px;margin-bottom:14px}}
 @media (max-width:520px){#impact .val{flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:2px;min-height:62px}}
+
+/* "Open to new opportunities" pill above the name (as in v1). */
+.portrait .opento{display:inline-flex;align-items:center;gap:8px;margin:0 0 6px;padding:5px 12px;border:1px solid #ffd98e55;border-radius:999px;background:#ffd98e10;font:11px/1.2 Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#ffd98e;white-space:nowrap}
+.portrait .opento i{width:7px;height:7px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 3px #3ddc8426;animation:opento 2.4s ease-in-out infinite}
+@keyframes opento{50%{box-shadow:0 0 0 6px #3ddc8400}}
+.portrait h1{margin-top:4px}
+@media(max-width:760px){.portrait .opento{font-size:9px;padding:4px 9px;gap:6px;margin-bottom:2px}}

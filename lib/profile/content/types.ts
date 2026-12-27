@@ -81,6 +81,8 @@ export type Content = {
     switchLang: string;
   };
   hero: {
+    /** Availability pill above the name. */
+    openTo: string;
     years: string;
     place: string;
     english: string;

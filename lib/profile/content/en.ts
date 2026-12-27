@@ -20,6 +20,7 @@ export const en: Content = {
     switchLang: "Español",
   },
   hero: {
+    openTo: "Open to new opportunities",
     years: "12+ years",
     place: "Bogotá, Colombia",
     english: "English B2",
@@ -37,7 +38,7 @@ export const en: Content = {
         job: "Engineering Manager · Full-Stack Engineer",
         period: "Profile",
         summary:
-          "I lead engineering teams and build software that scales with the business. I stay hands-on from the first product decision to production: writing code, shaping the architecture and helping engineers grow.",
+          "12+ years turning ideas into software and leading high-performing teams across front-end and full-stack environments. I stay hands-on from the first product decision to production: writing code, shaping the architecture and helping engineers grow.",
         metricLabel: "Production errors & hotfixes",
         metric: "−50%",
         target: "cases",

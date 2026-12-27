@@ -47,6 +47,10 @@ export default function Story({ t }: { t: Content["hero"] }) {
           <div className="portrait">
             <img src={asset("portrait.webp")} alt="" />
             <div>
+              <p className="opento">
+                <i aria-hidden="true" />
+                {t.openTo}
+              </p>
               <h1>
                 John <em>Fonseca.</em>
               </h1>
