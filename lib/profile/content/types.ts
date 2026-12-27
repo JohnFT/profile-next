@@ -94,7 +94,13 @@ export type Content = {
     slides: Slide[];
     leadMetricLabel: string;
   };
-  impact: { label: string; items: { value: string; unit?: string; label: string }[] };
+  impact: {
+    label: string;
+    /** Small heading over the cards, e.g. "Mercado Libre · 2024 – 2026". */
+    scope: string;
+    /** "before" is shown small and muted next to the result. */
+    items: { context: string; before?: string; value: string; unit?: string; label: string }[];
+  };
   career: {
     tag: string;
     title: string;

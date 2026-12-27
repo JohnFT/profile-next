@@ -123,11 +123,12 @@ export const en: Content = {
   },
   impact: {
     label: "Impact at a glance",
+    scope: "Mercado Libre · Search · 2024 – 2026",
     items: [
-      { value: ">15% → <0.5%", label: "Search non-blocking error rate" },
-      { value: "−50%", label: "Production errors & hotfixes" },
-      { value: "1 → 2–3", unit: "/wk", label: "Release frequency" },
-      { value: "15", label: "People led at Mercado Libre" },
+      { context: "Reliability", before: ">15%", value: "<0.5%", label: "Search non-blocking error rate" },
+      { context: "Quality", value: "−50%", label: "Production errors & hotfixes" },
+      { context: "Delivery", before: "1", value: "2–3", unit: "/wk", label: "Releases per week" },
+      { context: "Leadership", value: "15", label: "People led across teams" },
     ],
   },
   career: {

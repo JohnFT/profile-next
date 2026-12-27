@@ -125,11 +125,12 @@ export const es: Content = {
   },
   impact: {
     label: "Impacto en resumen",
+    scope: "Mercado Libre · Search · 2024 – 2026",
     items: [
-      { value: ">15% → <0,5%", label: "Errores no bloqueantes en Search" },
-      { value: "−50%", label: "Errores en producción y hotfixes" },
-      { value: "1 → 2–3", unit: "/sem", label: "Frecuencia de releases" },
-      { value: "15", label: "Personas lideradas en Mercado Libre" },
+      { context: "Confiabilidad", before: ">15%", value: "<0,5%", label: "Errores no bloqueantes en Search" },
+      { context: "Calidad", value: "−50%", label: "Errores en producción y hotfixes" },
+      { context: "Entrega", before: "1", value: "2–3", unit: "/sem", label: "Releases por semana" },
+      { context: "Liderazgo", value: "15", label: "Personas lideradas en varios equipos" },
     ],
   },
   career: {

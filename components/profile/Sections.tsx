@@ -13,15 +13,26 @@ export function Impact({ t }: { t: Content["impact"] }) {
   return (
     <section id="impact" aria-label={t.label}>
       <Sweep />
+      <div className="imphead">
+        <b>{t.label}</b>
+        <span>{t.scope}</span>
+      </div>
       <div className="imp">
-        {t.items.map((it) => (
-          <div key={it.label}>
-            <strong>
-              {it.value}
-              {it.unit && <small>{it.unit}</small>}
-            </strong>
-            <span>{it.label}</span>
-          </div>
+        {t.items.map((it, i) => (
+          <article key={it.label}>
+            <div className="ctx">
+              {it.context}
+              <i>0{i + 1}</i>
+            </div>
+            <div className="val">
+              {it.before && <s>{it.before}</s>}
+              <strong>
+                {it.value}
+                {it.unit && <small>{it.unit}</small>}
+              </strong>
+            </div>
+            <p className="lbl">{it.label}</p>
+          </article>
         ))}
       </div>
     </section>
