@@ -30,6 +30,10 @@ export const certificateLevel = (cert: Certificate) => cert.title.match(/\b(A1|A
 
 // All public Platzi diplomas, newest first, as listed on John's "Mis certificados" page.
 const platzi: RawCertificate[] = [
+  { id: 11976, date: "2026-10-27", category: "backend", title: "Curso de Visión Artificial con Python" },
+  { id: 11190, date: "2026-10-22", category: "backend", title: "Curso de FastAPI" },
+  { id: 4656, date: "2026-10-19", category: "backend", title: "Curso de Introducción al Desarrollo Backend" },
+  { id: 12286, date: "2026-10-13", category: "backend", title: "Curso de Fundamentos de Python" },
   { id: 4989, date: "2026-09-25", category: "english", title: "Curso de Inglés Intermedio B1: Expresiones de Tiempo y Cantidad" },
   { id: 2391, date: "2026-09-24", category: "english", title: "Curso de Inglés Intermedio B1: Descripción de Eventos y Preferencias" },
   { id: 2196, date: "2026-09-04", category: "english", title: "Curso de Inglés Básico A2: Descripciones y Comparaciones" },
@@ -138,9 +142,18 @@ const platzi: RawCertificate[] = [
   { id: 1004, date: "2016-05-06", category: "backend", title: "Curso básico de Java 2015" },
 ];
 
+// Platzi learning-route ("ruta") diplomas. Route ids can collide with course ids,
+// so their images are saved as public/diplomas/ruta-<id>.webp.
+// Inglés Básico A2 (route 12050) is left out: Platzi shows its diploma as locked.
+const platziRoutes: RawCertificate[] = [
+  { id: 8309, date: "2026-08-13", category: "english", title: "Ruta de Inglés Básico A1" },
+  { id: 100, date: "2020-04-26", category: "frontend", title: "Ruta para Full Stack Developer con JavaScript" },
+];
+
 // Udemy certificates; ids are the UC- codes from udemy.com/certificate/<id>/.
 // Older certificates are 1200×896; the newer Udemy layout is slightly shorter.
 const udemy: RawUdemyCertificate[] = [
+  { id: "UC-faee390e-4196-414d-9e7b-de56c84ef20e", date: "2026-12-23", category: "frontend", title: "Angular Pro: Lleva tus bases al siguiente nivel", width: 1200, height: 893 },
   { id: "UC-9a1e00cb-da92-4e3f-b044-3bf2abe03e37", date: "2026-10-09", category: "backend", title: "Patrones de diseño en Javascript y Node.JS", width: 1200, height: 893 },
   { id: "UC-RRC7O886", date: "2019-11-15", category: "design", title: "UX & Web Design Master Course: Strategy, Design, Development", width: 1200, height: 896 },
   { id: "UC-XDZ77R3U", date: "2019-11-15", category: "backend", title: "The Complete Guide to Becoming a Software Architect", width: 1200, height: 896 },
@@ -158,6 +171,17 @@ export const certificates: Certificate[] = [
     width: 864,
     height: 667,
     url: `${PLATZI_PROFILE}curso/${c.id}-course/diploma/detalle/`,
+  })),
+  ...platziRoutes.map((c) => ({
+    key: `platzi-ruta-${c.id}`,
+    provider: "Platzi" as const,
+    date: c.date,
+    category: c.category,
+    title: c.title,
+    image: `${basePath}/diplomas/ruta-${c.id}.webp`,
+    width: 864,
+    height: 667,
+    url: `${PLATZI_PROFILE}ruta/${c.id}-ruta/diploma/detalle/`,
   })),
   ...udemy.map((c) => ({
     key: `udemy-${c.id}`,
