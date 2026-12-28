@@ -38,7 +38,6 @@ export type Case = {
   /** Key in lib/profile/art.ts, or "release" for the release pipeline diagram. */
   art?: string;
   text: string;
-  award?: string;
   screen?: { src: string; alt: string };
   open?: boolean;
 };
@@ -195,6 +194,6 @@ export type Content = {
     openTo: string;
     openToText: string;
     rows: { email: string; linkedin: string; github: string; cv: string; cvLink: string; english: string; englishValue: string; based: string; basedValue: string };
-    form: { name: string; email: string; message: string; send: string; sending: string; sent: string; error: string };
+    direct: { title: string; text: string; whatsapp: string; email: string; greeting: string; subject: string };
   };
 };

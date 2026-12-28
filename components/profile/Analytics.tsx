@@ -64,6 +64,7 @@ export default function Analytics() {
       const h = a.href;
       if (h.includes("linkedin.com")) track("ver-linkedin");
       else if (h.includes("github.com")) track("ver-github", { repo: h.split("github.com/")[1] ?? "" });
+      else if (h.includes("wa.me/")) track("abrir-whatsapp");
       else if (h.startsWith("mailto:")) track("abrir-correo");
       else if (a.hasAttribute("download")) track("descargar-cv", { lugar: a.closest("#contact") ? "contacto" : "hero" });
       else if (a.hash === "#contact") track("nav-contactar");

@@ -186,7 +186,7 @@ export const es: Content = {
         cards: [
           { title: "Front-end a escala", text: "Diseñé y construí soluciones front-end escalables con React y Node.js para una plataforma de mucho tráfico y alta demanda." },
           { title: "Visión full-stack", text: "Aporté a las aplicaciones móviles y a servicios backend en Java, con una mirada full-stack en proyectos multiplataforma." },
-          { title: "Project lead", text: "Lideré proyectos durante un año dentro del rol. Ese trabajo me llevó al ascenso a Technical Leader en enero de 2024." },
+          { title: "Project lead", text: "Lideré proyectos durante un año dentro del rol, y ese trabajo me llevó al ascenso." },
         ],
         stack: ["React", "Node.js", "Java", "Mobile", "Microservicios"],
       },
@@ -275,14 +275,14 @@ export const es: Content = {
       number: "02",
       tag: "02 / Mercado Libre",
       title: ["Al frente de", "Search."],
-      text: "Entré a Mercado Libre como ingeniero senior y me convertí en líder técnico en enero de 2024. Mi trabajo era decidir qué problemas de confiabilidad y rendimiento atacaba primero el equipo de Search.",
+      text: "Como líder técnico, decidí qué problemas de confiabilidad y rendimiento atacaba primero el equipo de Search, fui mentor de equipos, y diseñé y lideré nuevas funcionalidades y soluciones.",
       jump: { href: "#cases", label: "Ver proyectos　↓" },
     },
     apps: {
       number: "03",
       tag: "03 / Proyectos personales",
       title: ["De una pregunta", "a una app."],
-      text: "En mis propios proyectos tomo todas las decisiones: el problema, el producto y el código. TalkReady empezó con una pregunta: ¿cómo puede alguien ensayar una entrevista de trabajo en inglés? MyRancho empezó con otra: ¿cómo puede un ganadero revisar su hato desde el celular?",
+      text: "Cada proyecto que construyo por mi cuenta empieza con una pregunta real del día a día. Desde ahí me encargo de todo: entender el problema, darle forma al producto y escribir el código, hasta que la idea se convierte en algo que la gente puede usar.",
       jump: { href: "#apps", label: "Ver apps　↓" },
     },
     skills: {
@@ -311,7 +311,7 @@ export const es: Content = {
     },
     {
       tag: "03 / 03　·　Mercado Libre",
-      text: "En Mercado Libre diseñé una API en Node.js con un servicio para cada etapa del release. Automatizamos las pruebas y usamos IA para supervisar los despliegues canary. Pasamos de un release por semana a dos o tres, con 50% menos errores en producción y hotfixes.",
+      text: "En Mercado Libre crecí de ingeniero senior a project lead, y después a líder técnico. Pasé de construir funcionalidades a diseñar los sistemas detrás de ellas, como la plataforma que automatiza los releases de Search con despliegues supervisados por IA, y a liderar equipos de hasta 15 personas.",
     },
   ],
   appsChapter: {
@@ -328,7 +328,7 @@ export const es: Content = {
   cases: {
     tag: "02 / Proyectos profesionales",
     title: "Decisiones e impacto",
-    lead: "En Mercado Libre fui dueño del backlog técnico de Search. Abre un proyecto para ver qué cambió detrás de cada número, o sigue bajando para ver cómo evolucionó mi rol en empresas anteriores.",
+    lead: "Abre un proyecto para ver qué cambió detrás de cada número, o sigue bajando para ver cómo evolucionó mi rol en empresas anteriores.",
     release: {
       results: [
         { value: "1 → 2–3", label: "releases por semana" },
@@ -405,7 +405,6 @@ export const es: Content = {
             meta: "2019 · Desarrollador Full Stack (C#, Angular 7, MongoDB), Arquitecto Front-End, Project Lead.",
             art: "caseChat",
             text: "Diseñé la arquitectura front-end en Angular 7 e integré MongoDB como base de datos de la mensajería en tiempo real del chat empresarial, con un backend en C#.",
-            award: "Suite Ophelia · Premio de Innovación 2019",
           },
           {
             num: "03",
@@ -414,7 +413,6 @@ export const es: Content = {
             meta: "2019 · Desarrollador Full Stack (C#, Angular 7), Arquitecto Front-End, Project Lead.",
             art: "caseForum",
             text: "Construí la arquitectura front-end en Angular 7 sobre un backend en C# para los foros corporativos de la suite, con foco en la interacción y la moderación de contenido.",
-            award: "Suite Ophelia · Premio de Innovación 2019",
           },
           {
             num: "04",
@@ -423,7 +421,6 @@ export const es: Content = {
             meta: "2018 – 2019 · Gestión del proyecto, desarrollador principal, Arquitecto de Software, Project Lead.",
             art: "caseGoodDay",
             text: "Lideré la arquitectura y el desarrollo de un CRM con funciones de red social empresarial, coordinando al equipo de desarrollo y las decisiones de producto de punta a punta.",
-            award: "Suite Ophelia · Premio de Innovación 2019",
           },
           {
             num: "05",
@@ -432,7 +429,6 @@ export const es: Content = {
             meta: "2018 · Desarrollador Full Stack (C#, Angular 7), Arquitecto Front-End, Project Lead.",
             art: "caseNews",
             text: "Construí el periódico web corporativo full-stack con C# y Angular 7, estructurando la arquitectura front-end para publicar y gestionar el contenido editorial.",
-            award: "Suite Ophelia · Premio de Innovación 2019",
           },
         ],
       },
@@ -473,9 +469,9 @@ export const es: Content = {
     ],
   },
   apps: {
-    tag: "03 / Proyectos personales",
-    title: "Proyectos personales",
-    lead: "TalkReady y MyRancho son dos productos que construyo en mi tiempo libre. Los dos siguen en desarrollo.",
+    tag: "03 / Apps y repositorios",
+    title: "Lo que construyo por mi cuenta",
+    lead: "Dos productos en desarrollo, dos repositorios públicos y tres proyectos más pequeños.",
     privateRepo: "Repo privado · código a solicitud",
     cards: [
       {
@@ -675,7 +671,7 @@ export const es: Content = {
     },
   },
   certs: {
-    tag: "05 / Formación continua",
+    tag: "05 / Cursos y diplomas",
     title: "Galería de certificados",
     lead: "Explora mis cursos por disciplina. Cada diploma enlaza a su plataforma.",
     countLabel: "certificados",
@@ -715,14 +711,13 @@ export const es: Content = {
       based: "Ubicación",
       basedValue: "Bogotá, Colombia (UTC−5) · remoto",
     },
-    form: {
-      name: "Nombre",
-      email: "Correo",
-      message: "Mensaje",
-      send: "Enviar mensaje",
-      sending: "Enviando…",
-      sent: "¡Mensaje enviado! Te respondo pronto.",
-      error: "No se pudo enviar el mensaje. Escríbeme a",
+    direct: {
+      title: "Hablemos directamente",
+      text: "WhatsApp es la forma más rápida de contactarme. Si prefieres, envíame un correo.",
+      whatsapp: "Escríbeme por WhatsApp ↗",
+      email: "Enviar un correo",
+      greeting: "Hola John, vi tu portafolio y me gustaría hablar contigo.",
+      subject: "Contacto desde tu portafolio",
     },
   },
 };

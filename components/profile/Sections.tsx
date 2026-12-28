@@ -164,7 +164,6 @@ function CaseItem({ c, release }: { c: Case; release: Content["cases"]["release"
         )
       )}
       <p>{c.text}</p>
-      {c.award && <p className="gold">{c.award}</p>}
       {c.screen && <img className="screen" alt={c.screen.alt} src={asset(c.screen.src)} />}
     </details>
   );

@@ -184,7 +184,7 @@ export const en: Content = {
         cards: [
           { title: "Front-end at scale", text: "I designed and built scalable front-end solutions with React and Node.js for a high-traffic, high-demand platform." },
           { title: "Full-stack reach", text: "I contributed to mobile applications and Java backend services, bringing a full-stack view to multi-platform projects." },
-          { title: "Project lead", text: "I led projects for a year within the role. That work led to my promotion to Technical Leader in January 2024." },
+          { title: "Project lead", text: "I led projects for a year within the role, which led to my promotion." },
         ],
         stack: ["React", "Node.js", "Java", "Mobile", "Microservices"],
       },
@@ -273,14 +273,14 @@ export const en: Content = {
       number: "02",
       tag: "02 / Mercado Libre",
       title: ["Owning", "Search."],
-      text: "I joined Mercado Libre as a senior engineer and became a technical leader in January 2024. My job was deciding which reliability and performance problems the Search team tackled first.",
+      text: "As technical leader, I decided which reliability and performance problems the Search team tackled first, mentored teams, and designed and led new features and solutions.",
       jump: { href: "#cases", label: "Explore projects　↓" },
     },
     apps: {
       number: "03",
       tag: "03 / Personal projects",
       title: ["From a question", "to an app."],
-      text: "On my own projects I own every decision: the problem, the product and the code. TalkReady started with one question: how can someone rehearse a job interview in English? MyRancho started with another: how can a rancher check the herd from a phone?",
+      text: "Every project I build on my own starts with a real question from everyday life. I take it from there: understanding the problem, shaping the product and writing the code, until the idea becomes something people can use.",
       jump: { href: "#apps", label: "Explore apps　↓" },
     },
     skills: {
@@ -309,7 +309,7 @@ export const en: Content = {
     },
     {
       tag: "03 / 03　·　Mercado Libre",
-      text: "At Mercado Libre, I designed a Node.js API with separate services for each release stage. We automated testing and used AI to supervise canary deployments. We went from one release a week to two or three, with 50% fewer production errors and hotfixes.",
+      text: "At Mercado Libre, I grew from senior engineer to project lead, and then to technical leader. I went from building features to designing the systems behind them, like the platform that automates Search releases with AI-supervised deployments, and to leading teams of up to 15 people.",
     },
   ],
   appsChapter: {
@@ -326,7 +326,7 @@ export const en: Content = {
   cases: {
     tag: "02 / Professional projects",
     title: "Decisions & impact",
-    lead: "At Mercado Libre, I owned the technical backlog for Search. Open a project to see what changed behind each number, or keep scrolling to see how my role evolved at earlier companies.",
+    lead: "Open a project to see what changed behind each number, or keep scrolling to see how my role evolved at earlier companies.",
     release: {
       results: [
         { value: "1 → 2–3", label: "releases per week" },
@@ -403,7 +403,6 @@ export const en: Content = {
             meta: "2019 · Full Stack Developer (C#, Angular 7, MongoDB), Front-End Architect, Project Lead.",
             art: "caseChat",
             text: "Designed the front-end architecture in Angular 7 and integrated MongoDB as the database for the enterprise chat's real-time messaging, with a C# backend.",
-            award: "Ophelia Suite · 2019 Innovation Award",
           },
           {
             num: "03",
@@ -412,7 +411,6 @@ export const en: Content = {
             meta: "2019 · Full Stack Developer (C#, Angular 7), Front-End Architect, Project Lead.",
             art: "caseForum",
             text: "Built the front-end architecture in Angular 7 over a C# backend for the suite's corporate forums, with a focus on interaction and content moderation.",
-            award: "Ophelia Suite · 2019 Innovation Award",
           },
           {
             num: "04",
@@ -421,7 +419,6 @@ export const en: Content = {
             meta: "2018 – 2019 · Project management, lead developer, Software Architect, Project Lead.",
             art: "caseGoodDay",
             text: "Led the software architecture and development of a CRM with enterprise social-network features, coordinating the development team and product decisions end to end.",
-            award: "Ophelia Suite · 2019 Innovation Award",
           },
           {
             num: "05",
@@ -430,7 +427,6 @@ export const en: Content = {
             meta: "2018 · Full Stack Developer (C#, Angular 7), Front-End Architect, Project Lead.",
             art: "caseNews",
             text: "Built the corporate web newspaper full stack with C# and Angular 7, structuring the front-end architecture for publishing and managing editorial content.",
-            award: "Ophelia Suite · 2019 Innovation Award",
           },
         ],
       },
@@ -471,9 +467,9 @@ export const en: Content = {
     ],
   },
   apps: {
-    tag: "03 / Personal projects",
-    title: "Personal projects",
-    lead: "TalkReady and MyRancho are two products I’m building on my own time. Both are still in development.",
+    tag: "03 / Apps & repositories",
+    title: "What I build on my own",
+    lead: "Two products in progress, two public repositories and three smaller projects.",
     privateRepo: "Private repo · code on request",
     cards: [
       {
@@ -629,7 +625,7 @@ export const en: Content = {
     yrs: "yrs",
   },
   certs: {
-    tag: "05 / Continuing education",
+    tag: "05 / Courses & diplomas",
     title: "Certificate gallery",
     lead: "Browse my coursework by discipline. Each diploma links to its provider.",
     countLabel: "certificates",
@@ -669,14 +665,13 @@ export const en: Content = {
       based: "Based in",
       basedValue: "Bogotá, Colombia (UTC−5) · remote",
     },
-    form: {
-      name: "Name",
-      email: "Email",
-      message: "Message",
-      send: "Send message",
-      sending: "Sending…",
-      sent: "Message sent! I'll get back to you soon.",
-      error: "The message couldn’t be sent. Write to me at",
+    direct: {
+      title: "Talk to me directly",
+      text: "WhatsApp is the fastest way to reach me. If you prefer, send me an email.",
+      whatsapp: "Message me on WhatsApp ↗",
+      email: "Send an email",
+      greeting: "Hi John, I saw your portfolio and would like to talk with you.",
+      subject: "Contact from your portfolio",
     },
   },
 };
