@@ -49,7 +49,7 @@ export const en: Content = {
         job: "Technical Leader",
         period: "From Jan 2024",
         summary:
-          "I led teams of up to 15 engineers and many initiatives across Mercado Libre’s main applications, including Search, Home and the product page (VPP). I designed architecture solutions, made key technical decisions, managed projects and mentored developers, while maintaining, supporting and improving those applications.",
+          "I led teams of up to 15 engineers across Mercado Libre’s main applications: Search, Home and the product page (VPP). I designed architecture, made technical decisions, managed projects, mentored developers and supported those applications in production.",
         metricLabel: "Search reliability",
         metric: ">15% → <0.5%",
         target: "role0",
@@ -82,7 +82,7 @@ export const en: Content = {
         job: "Senior Software Engineering Manager",
         period: "May 2017 – Apr 2019",
         summary:
-          "I led front-end teams building business process management (BPM) software. We migrated applications from Delphi to AngularJS, then to Angular 2, 4 and up to 7. I defined the architecture and UX standards for five enterprise products, designed dynamic forms and live process tracking, and worked on parts of the C# backend. The suite won the 2019 Innovation Award.",
+          "I led front-end teams building BPM software and migrated applications from Delphi to AngularJS, then to Angular 2, 4 and 7. I defined the architecture and UX of five products and worked on parts of the C# backend. 2019 Innovation Award.",
         metricLabel: "Ophelia Suite",
         metric: "5 products",
         target: "ophelia",
@@ -220,8 +220,17 @@ export const en: Content = {
         period: "May 2017 – April 2019",
         logo: "logo-digitalware.webp",
         intro:
-          "I led front-end teams across the Ophelia suite. I defined technical and UX standards for five products spanning business workflows, corporate news, customer relationships, forums and real-time chat.",
+          "I led front-end teams across the Ophelia suite, built around business process management (BPM). I defined technical and UX standards for five products spanning business workflows, corporate news, customer relationships, forums and real-time chat.",
+        columns: 2,
         cards: [
+          {
+            title: "From Delphi to the web",
+            text: "We migrated applications from Delphi to AngularJS, then to Angular 2, 4 and up to 7.",
+          },
+          {
+            title: "BPM and architecture",
+            text: "I defined the front-end architecture, designed dynamic forms and live process tracking, and worked on parts of the C# backend.",
+          },
           {
             title: "GoodDay",
             text: "As project lead and lead developer, I coordinated the team, made product decisions and designed the architecture for a CRM with an internal social network.",

@@ -35,7 +35,9 @@ EN = dict(
             'Combined development and DevOps to speed up software delivery without sacrificing quality.']),
         ('Senior Software Engineering Manager', 'DigitalWare', 'May 2017 – April 2019 · Bogotá, Colombia', [
             'Designed product and software architectures, directing technology innovation projects end to end.',
-            'Led front-end teams as architect, setting technical and user-experience standards.',
+            'Led front-end teams as architect, setting technical and user-experience standards for five enterprise products.',
+            'Built business process management (BPM) software with dynamic forms and live process tracking, working on parts of the C# backend.',
+            'Led the migration of applications from Delphi to AngularJS, then to Angular 2, 4 and up to 7.',
             'Combined product vision, software architecture, and team leadership, recognized with the 2019 Innovation Award.']),
         ('Development Analyst / Database Manager', 'Simple SA', 'September 2015 – May 2017 · Bogotá, Colombia', [
             'Led development and database administration (MySQL, PostgreSQL, Oracle, SQLite, H2) and worked with Talend on ETL processes.',
@@ -62,7 +64,7 @@ EN = dict(
          'Automated E2E regression framework with visual comparison, integrated into the CI/CD pipeline, moving from a 100% manual process to 10% automated. Cut regression time from a full day to about an hour, allowing the entire cycle — regression and deployment — to close within a single day.',
          'Initiator and owner of the initiative.'),
         ('Ophelia Suite', '2017 – 2019', None,
-         'Designed the front-end architecture (C#, Angular 2/7) of five enterprise products at DigitalWare: Ophelia Portal (BPM and dynamic forms), Ophelia News (corporate newspaper), GoodDay (CRM and enterprise social network), Ophelia Forum, and Ophelia Chat (real-time messaging with MongoDB). The suite was recognized with the 2019 Innovation Award.',
+         'Designed the front-end architecture (C#, Angular 2/4/7) of five enterprise products at DigitalWare: Ophelia Portal (BPM and dynamic forms), Ophelia News (corporate newspaper), GoodDay (CRM and enterprise social network), Ophelia Forum, and Ophelia Chat (real-time messaging with MongoDB). The suite was recognized with the 2019 Innovation Award.',
          'Full Stack Developer, Front-End Architect, Project Lead (on GoodDay, also project management and lead developer).'),
         ('Reporting Portal / +Simple', '2016', 'infosimple.co/gestionsimple',
          'Architected and evolved a social-security transactional portal (AngularJS / Java), adding report generation, payroll payment, bank dispersal files, and a dynamic template manager.',
@@ -109,7 +111,9 @@ ES = dict(
             'Combiné desarrollo y DevOps para acelerar la entrega de software sin sacrificar calidad.']),
         ('Senior Software Engineering Manager', 'DigitalWare', 'Mayo 2017 – Abril 2019 · Bogotá, Colombia', [
             'Diseñé producto y arquitecturas de software, dirigiendo proyectos de innovación tecnológica de principio a fin.',
-            'Lideré equipos de front-end como arquitecto, estableciendo estándares técnicos y de experiencia de usuario.',
+            'Lideré equipos de front-end como arquitecto, estableciendo estándares técnicos y de experiencia de usuario para cinco productos empresariales.',
+            'Desarrollé software de gestión de procesos de negocio (BPM) con formularios dinámicos y seguimiento de procesos en vivo, y trabajé en partes del backend en C#.',
+            'Lideré la migración de aplicaciones de Delphi a AngularJS, y luego a Angular 2, 4 y hasta 7.',
             'Combiné visión de producto, arquitectura de software y liderazgo de equipo, reconocido con el Premio de Innovación 2019.']),
         ('Analista de Desarrollo / Database Manager', 'Simple SA', 'Septiembre 2015 – Mayo 2017 · Bogotá, Colombia', [
             'Lideré el desarrollo y la administración de bases de datos: MySQL, PostgreSQL, Oracle, SQLite y H2.',
@@ -136,7 +140,7 @@ ES = dict(
          'Framework de regresión automática E2E con comparación visual, integrado al pipeline de CI/CD, migrando de un proceso 100% manual a un 10% automatizado. Redujo el tiempo de regresión de un día completo a una hora, permitiendo cerrar todo el ciclo —regresión y despliegue— en un mismo día.',
          'Impulsor y responsable de la iniciativa.'),
         ('Ophelia Suite', '2017 – 2019', None,
-         'Diseñé la arquitectura front-end (C#, Angular 2/7) de cinco productos empresariales de DigitalWare: Ophelia Portal (BPM y formularios dinámicos), Ophelia News (periódico corporativo), GoodDay (CRM y red social empresarial), Ophelia Forum y Ophelia Chat (mensajería en tiempo real con MongoDB). La suite fue reconocida con el Premio de Innovación 2019.',
+         'Diseñé la arquitectura front-end (C#, Angular 2/4/7) de cinco productos empresariales de DigitalWare: Ophelia Portal (BPM y formularios dinámicos), Ophelia News (periódico corporativo), GoodDay (CRM y red social empresarial), Ophelia Forum y Ophelia Chat (mensajería en tiempo real con MongoDB). La suite fue reconocida con el Premio de Innovación 2019.',
          'Full Stack Developer, Arquitecto Front-End, Líder de proyecto (en GoodDay, además gestión de proyecto y desarrollador líder).'),
         ('Portal Reportes / +Simple', '2016', 'infosimple.co/gestionsimple',
          'Arquitecturé y evolucioné un portal transaccional de seguridad social (AngularJS / Java), incorporando generación de reportes, pago de planillas, archivos de dispersión bancaria y un gestor de plantillas dinámicas.',

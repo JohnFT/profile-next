@@ -89,7 +89,7 @@ export const skillAreas: SkillArea[] = [
     "estimate": false,
     "width": 54.55,
     "context": "DigitalWare",
-    "description": "Designed front-end architecture for the Ophelia suite."
+    "description": "Designed front-end architecture for the Ophelia suite and led migrations through Angular 2, 4 and 7."
    },
    {
     "name": "AngularJS",
@@ -97,8 +97,8 @@ export const skillAreas: SkillArea[] = [
     "core": false,
     "estimate": false,
     "width": 18.18,
-    "context": "Simple & Kidon",
-    "description": "Built payroll features and interactive web experiences."
+    "context": "Simple, Kidon & DigitalWare",
+    "description": "Built payroll features and interactive web experiences, and migrated Delphi applications to the web."
    },
    {
     "name": "Vue.js",
@@ -175,7 +175,7 @@ export const skillAreas: SkillArea[] = [
     "estimate": false,
     "width": 18.18,
     "context": "DigitalWare",
-    "description": "Backend integration for Ophelia Chat."
+    "description": "Backend integration for Ophelia Chat and parts of the BPM backend."
    },
    {
     "name": "Python",

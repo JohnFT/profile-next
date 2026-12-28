@@ -51,7 +51,7 @@ export const es: Content = {
         job: "Technical Leader",
         period: "Desde ene 2024",
         summary:
-          "Lideré equipos de hasta 15 ingenieros y muchas iniciativas en las principales aplicaciones de Mercado Libre, como Search, Home y la página de producto (VPP). Diseñé soluciones de arquitectura, tomé decisiones técnicas clave, gestioné proyectos y fui mentor de desarrolladores, además de mantener, dar soporte y mejorar esas aplicaciones.",
+          "Lideré equipos de hasta 15 ingenieros en las principales aplicaciones de Mercado Libre: Search, Home y la página de producto (VPP). Diseñé arquitectura, tomé decisiones técnicas, gestioné proyectos, fui mentor de desarrolladores y di soporte en producción.",
         metricLabel: "Confiabilidad de Search",
         metric: ">15% → <0,5%",
         target: "role0",
@@ -84,7 +84,7 @@ export const es: Content = {
         job: "Senior Software Engineering Manager",
         period: "May 2017 – Abr 2019",
         summary:
-          "Lideré equipos front-end que construían software de gestión de procesos de negocio (BPM). Migramos aplicaciones de Delphi a AngularJS, y luego a Angular 2, 4 y hasta 7. Definí la arquitectura y los estándares de UX de cinco productos empresariales, diseñé formularios dinámicos y seguimiento de procesos en vivo, y trabajé en partes del backend en C#. La suite ganó el Premio de Innovación 2019.",
+          "Lideré equipos front-end de software BPM y migré aplicaciones de Delphi a AngularJS, y luego a Angular 2, 4 y 7. Definí la arquitectura y la UX de cinco productos y trabajé en partes del backend en C#. Premio de Innovación 2019.",
         metricLabel: "Suite Ophelia",
         metric: "5 productos",
         target: "ophelia",
@@ -222,8 +222,17 @@ export const es: Content = {
         period: "Mayo de 2017 – abril de 2019",
         logo: "logo-digitalware.webp",
         intro:
-          "Lideré los equipos front-end de la suite Ophelia. Definí los estándares técnicos y de UX de cinco productos: flujos de negocio, noticias corporativas, relación con clientes, foros y chat en tiempo real.",
+          "Lideré los equipos front-end de la suite Ophelia, centrada en la gestión de procesos de negocio (BPM). Definí los estándares técnicos y de UX de cinco productos: flujos de negocio, noticias corporativas, relación con clientes, foros y chat en tiempo real.",
+        columns: 2,
         cards: [
+          {
+            title: "De Delphi a la web",
+            text: "Migramos aplicaciones de Delphi a AngularJS, y luego a Angular 2, 4 y hasta 7.",
+          },
+          {
+            title: "BPM y arquitectura",
+            text: "Definí la arquitectura front-end, diseñé formularios dinámicos y seguimiento de procesos en vivo, y trabajé en partes del backend en C#.",
+          },
           {
             title: "GoodDay",
             text: "Como project lead y desarrollador principal, coordiné al equipo, tomé decisiones de producto y diseñé la arquitectura de un CRM con red social interna.",
@@ -635,8 +644,8 @@ export const es: Content = {
       Trello: { context: "Planeación", description: "Organizar tareas y prioridades en tableros." },
       Jira: { context: "Planeación", description: "Seguimiento del backlog y las entregas." },
       React: { description: "Construí interfaces de Search y refactoricé componentes para mejorar el rendimiento." },
-      Angular: { description: "Diseñé la arquitectura front-end de la suite Ophelia." },
-      AngularJS: { description: "Funcionalidades de nómina y experiencias web interactivas." },
+      Angular: { description: "Diseñé la arquitectura front-end de la suite Ophelia y lideré las migraciones por Angular 2, 4 y 7." },
+      AngularJS: { context: "Simple, Kidon y DigitalWare", description: "Funcionalidades de nómina, experiencias web interactivas y migración de aplicaciones Delphi a la web." },
       "Vue.js": { context: "Cursos", description: "Interfaces basadas en componentes y estado reactivo." },
       NativeScript: { context: "Conocimiento", description: "Interfaces móviles nativas con JavaScript." },
       TypeScript: { context: "DigitalWare, Mercado Libre y proyectos personales", description: "Código tipado de front-end y Node.js, de apps en Angular a TalkReady y MyRancho." },
@@ -644,7 +653,7 @@ export const es: Content = {
       Java: { description: "Funcionalidades de nómina en Simple y servicios backend en Mercado Libre." },
       "Java 21": { context: "LTS actual", description: "Desarrollo backend con las funciones modernas de Java." },
       PHP: { context: "Opentic y Simple", description: "Desarrollo web full-stack." },
-      "C#": { description: "Integración backend de Ophelia Chat." },
+      "C#": { description: "Integración backend de Ophelia Chat y partes del backend de BPM." },
       Python: { context: "Opentic y DealScan", description: "Aplicaciones web con Django y un proyecto personal de comparación de precios." },
       Express: { context: "Conocimiento", description: "Rutas HTTP y middleware para APIs en Node.js." },
       Spring: { context: "Backend en Java", description: "Servicios REST con Spring Boot y Java, incluidos los dos backends de Northgate Cover." },
