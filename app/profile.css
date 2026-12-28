@@ -375,3 +375,7 @@ nav .langswitch+#pause{margin-left:0}
 @media(prefers-reduced-motion:reduce){.portrait .opento i:after{animation:none}}
 .portrait h1{margin-top:4px}
 @media(max-width:760px){.portrait .opento{font-size:9px;padding:4px 9px;gap:6px;margin-bottom:2px}}
+/* Phones: keep the three hero links on one line and above the artwork, so long summaries never push the CV link behind it. */
+@media (max-width:760px){.stage .copy{z-index:2}.stage .copy .btn,.stage .copy .btn~a{font-size:13px!important;white-space:nowrap}.stage .copy .btn{padding:11px 13px}.stage .copy .btn~a{margin:0 0 0 7px!important}}
+@media (max-width:760px) and (min-height:731px){.stage #showcase{bottom:13svh}}
+@media (max-width:379px){.stage .copy .btn,.stage .copy .btn~a{font-size:12px!important}.stage .copy .btn{padding:10px 11px}.stage .copy .btn~a{margin-left:4px!important}}

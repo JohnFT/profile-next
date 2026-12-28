@@ -51,7 +51,7 @@ export const es: Content = {
         job: "Technical Leader",
         period: "Desde ene 2024",
         summary:
-          "Lideré equipos de hasta 15 ingenieros, definí las prioridades técnicas de Search y fui mentor de desarrolladores front-end. Juntos bajamos la tasa de errores no bloqueantes de más del 15% a menos del 0,5%.",
+          "Lideré equipos de hasta 15 ingenieros y muchas iniciativas en las principales aplicaciones de Mercado Libre, como Search, Home y la página de producto (VPP). Diseñé soluciones de arquitectura, tomé decisiones técnicas clave, gestioné proyectos y fui mentor de desarrolladores, además de mantener, dar soporte y mejorar esas aplicaciones.",
         metricLabel: "Confiabilidad de Search",
         metric: ">15% → <0,5%",
         target: "role0",
@@ -84,7 +84,7 @@ export const es: Content = {
         job: "Senior Software Engineering Manager",
         period: "May 2017 – Abr 2019",
         summary:
-          "Lideré equipos front-end y definí los estándares de arquitectura y UX de cinco productos empresariales. Para Ophelia Portal diseñé el front-end de los formularios dinámicos y el seguimiento de procesos en vivo. La suite ganó el Premio de Innovación 2019.",
+          "Lideré equipos front-end que construían software de gestión de procesos de negocio (BPM). Migramos aplicaciones de Delphi a AngularJS y luego a Angular 4. Definí la arquitectura y los estándares de UX de cinco productos empresariales, diseñé formularios dinámicos y seguimiento de procesos en vivo, y trabajé en partes del backend en C#. La suite ganó el Premio de Innovación 2019.",
         metricLabel: "Suite Ophelia",
         metric: "5 productos",
         target: "ophelia",

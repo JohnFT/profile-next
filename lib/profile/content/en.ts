@@ -49,7 +49,7 @@ export const en: Content = {
         job: "Technical Leader",
         period: "From Jan 2024",
         summary:
-          "I led teams of up to 15 engineers, owned the technical priorities for Search and mentored front-end developers. Together we cut the non-blocking error rate from over 15% to under 0.5%.",
+          "I led teams of up to 15 engineers and many initiatives across Mercado Libre’s main applications, including Search, Home and the product page (VPP). I designed architecture solutions, made key technical decisions, managed projects and mentored developers, while maintaining, supporting and improving those applications.",
         metricLabel: "Search reliability",
         metric: ">15% → <0.5%",
         target: "role0",
@@ -82,7 +82,7 @@ export const en: Content = {
         job: "Senior Software Engineering Manager",
         period: "May 2017 – Apr 2019",
         summary:
-          "I led front-end teams and set the architecture and UX standards for five enterprise products. For Ophelia Portal, I designed the front-end behind dynamic forms and live process tracking. The suite received the 2019 Innovation Award.",
+          "I led front-end teams building business process management (BPM) software. We migrated applications from Delphi to AngularJS and later to Angular 4. I defined the architecture and UX standards for five enterprise products, designed dynamic forms and live process tracking, and worked on parts of the C# backend. The suite won the 2019 Innovation Award.",
         metricLabel: "Ophelia Suite",
         metric: "5 products",
         target: "ophelia",
