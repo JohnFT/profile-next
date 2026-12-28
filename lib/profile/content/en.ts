@@ -82,7 +82,7 @@ export const en: Content = {
         job: "Senior Software Engineering Manager",
         period: "May 2017 – Apr 2019",
         summary:
-          "I led front-end teams building business process management (BPM) software. We migrated applications from Delphi to AngularJS and later to Angular 4. I defined the architecture and UX standards for five enterprise products, designed dynamic forms and live process tracking, and worked on parts of the C# backend. The suite won the 2019 Innovation Award.",
+          "I led front-end teams building business process management (BPM) software. We migrated applications from Delphi to AngularJS, then to Angular 2, 4 and up to 7. I defined the architecture and UX standards for five enterprise products, designed dynamic forms and live process tracking, and worked on parts of the C# backend. The suite won the 2019 Innovation Award.",
         metricLabel: "Ophelia Suite",
         metric: "5 products",
         target: "ophelia",
