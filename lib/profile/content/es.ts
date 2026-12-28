@@ -152,15 +152,24 @@ export const es: Content = {
         period: "Desde enero de 2024",
         logo: "logo-mercadolibre.webp",
         intro:
-          "Entré a Mercado Libre como ingeniero de software senior en 2020. Después de un año como project lead dentro de ese rol, pasé al liderazgo técnico en enero de 2024.",
+          "Después de un año como project lead, pasé al liderazgo técnico en enero de 2024. Desde entonces he liderado el trabajo en las principales aplicaciones de Mercado Libre, desde la primera decisión de arquitectura hasta el soporte en producción.",
+        columns: 2,
         cards: [
           {
-            title: "Definir prioridades",
-            text: "Fui dueño del backlog técnico de Search en web móvil y escritorio. Coordiné alcance, tiempos y prioridades entre iniciativas en paralelo, como mejoras de rendimiento, refactorización de componentes y automatización de releases.",
+            title: "Liderar iniciativas",
+            text: "Lideré equipos de hasta 15 personas en Search, Home y la página de producto (VPP), y gestioné alcance, tiempos y prioridades de varios proyectos a la vez.",
+          },
+          {
+            title: "Diseñar soluciones",
+            text: "Tomé decisiones técnicas clave y diseñé la arquitectura de la automatización de releases, un asistente de compras conversacional y una experiencia de búsqueda dentro de la app nativa.",
+          },
+          {
+            title: "Mejorar y dar soporte",
+            text: "Mantuve las aplicaciones y les di soporte en producción. En Search, además, lideré las mejoras de rendimiento, deuda técnica y componentes.",
           },
           {
             title: "Hacer crecer al equipo",
-            text: "Fui mentor de ingenieros front-end y formé equipos en React y Node.js. También tomé decisiones de arquitectura para funcionalidades nuevas, como un asistente de compras conversacional, y lideré el desarrollo de una experiencia de búsqueda dentro de la app nativa.",
+            text: "Fui mentor de ingenieros front-end y formé equipos en React y Node.js.",
           },
         ],
         decision: {
@@ -275,7 +284,7 @@ export const es: Content = {
       number: "02",
       tag: "02 / Mercado Libre",
       title: ["Al frente de", "Search."],
-      text: "Como líder técnico, decidí qué problemas de confiabilidad y rendimiento atacaba primero el equipo de Search, fui mentor de equipos, y diseñé y lideré nuevas funcionalidades y soluciones.",
+      text: "Search es donde más a fondo trabajé. Fui dueño de su backlog técnico y decidí qué atacar primero: confiabilidad, rendimiento o deuda técnica. Fui mentor del equipo, diseñé las soluciones detrás de las nuevas funcionalidades y las lideré hasta producción, desde la automatización de releases hasta un asistente de compras con IA.",
       jump: { href: "#cases", label: "Ver proyectos　↓" },
     },
     apps: {
@@ -339,7 +348,7 @@ export const es: Content = {
     ophelia: {
       tag: "01 / Proyecto destacado · 2017 – 2018",
       title: "Ophelia Portal",
-      text: "Diseñé la arquitectura front-end y lideré la UX de un portal de gestión de procesos de negocio (BPM). Trabajé con Angular 2 y C# en formularios dinámicos, reportes y seguimiento de procesos en tiempo real.",
+      text: "Definí la arquitectura y lideré la UX de un portal de gestión de procesos de negocio (BPM). Migramos aplicaciones de Delphi a AngularJS, y luego a Angular 2, 4 y hasta 7. Diseñé formularios dinámicos, reportes y seguimiento de procesos en tiempo real, y trabajé en partes del backend en C#.",
       caption: "Formularios que cambian según el tipo de solicitud, seguimiento del proceso en vivo y los cinco productos de la suite Ophelia.",
       note: "Ilustración de las funcionalidades en las que trabajé.",
       link: "Ver el producto actual en Digital Ware ↗\uFE0E",

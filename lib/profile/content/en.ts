@@ -150,15 +150,24 @@ export const en: Content = {
         period: "From January 2024",
         logo: "logo-mercadolibre.webp",
         intro:
-          "I joined Mercado Libre as a senior software engineer in 2020. After a year as a project lead within that role, I moved into technical leadership in January 2024.",
+          "After a year as project lead, I moved into technical leadership in January 2024. Since then I have led work on Mercado Libre’s main applications, from the first architecture decision to production support.",
+        columns: 2,
         cards: [
           {
-            title: "Setting priorities",
-            text: "I owned the technical backlog for Search across mobile and desktop web. I coordinated scope, timelines and priorities across concurrent initiatives, including performance improvements, component refactoring and release automation.",
+            title: "Leading initiatives",
+            text: "I led teams of up to 15 people across Search, Home and the product page (VPP), and managed scope, timelines and priorities for several projects at once.",
+          },
+          {
+            title: "Designing solutions",
+            text: "I made key technical decisions and designed the architecture for release automation, a conversational shopping assistant and a search experience inside the native app.",
+          },
+          {
+            title: "Improving and supporting",
+            text: "I maintained the applications and supported them in production. In Search, I also led the work on performance, technical debt and better components.",
           },
           {
             title: "Growing engineers",
-            text: "I mentored front-end engineers and trained teams working with React and Node.js. I also made architecture decisions for new features, including a conversational shopping assistant, and led the development of a search experience inside the native app.",
+            text: "I mentored front-end engineers and trained teams working with React and Node.js.",
           },
         ],
         decision: {
@@ -273,7 +282,7 @@ export const en: Content = {
       number: "02",
       tag: "02 / Mercado Libre",
       title: ["Owning", "Search."],
-      text: "As technical leader, I decided which reliability and performance problems the Search team tackled first, mentored teams, and designed and led new features and solutions.",
+      text: "Search is where I went deepest. I owned its technical backlog and decided what to tackle first: reliability, performance or technical debt. I mentored the team, designed the solutions behind new features and led them to production, from release automation to an AI shopping assistant.",
       jump: { href: "#cases", label: "Explore projects　↓" },
     },
     apps: {
@@ -337,7 +346,7 @@ export const en: Content = {
     ophelia: {
       tag: "01 / Featured project · 2017 – 2018",
       title: "Ophelia Portal",
-      text: "I designed the front-end architecture and led UX for a business process management (BPM) portal. I worked across Angular 2 and C# on dynamic forms, reporting and real-time process tracking.",
+      text: "I defined the architecture and led UX for a business process management (BPM) portal. We migrated applications from Delphi to AngularJS, then to Angular 2, 4 and up to 7. I designed dynamic forms, reporting and real-time process tracking, and worked on parts of the C# backend.",
       caption: "Dynamic forms that change with each request type, live process tracking, and the five products of the Ophelia suite.",
       note: "Illustration of the features I worked on.",
       link: "View the current product at Digital Ware ↗\uFE0E",
