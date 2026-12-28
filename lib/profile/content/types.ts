@@ -194,6 +194,6 @@ export type Content = {
     openTo: string;
     openToText: string;
     rows: { email: string; linkedin: string; github: string; cv: string; cvLink: string; english: string; englishValue: string; based: string; basedValue: string };
-    direct: { title: string; text: string; whatsapp: string; email: string; greeting: string; subject: string };
+    direct: { title: string; text: string; whatsapp: string; email: string; greeting: string; subject: string; copied: string; address: string; app: string };
   };
 };

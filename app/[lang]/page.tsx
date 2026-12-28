@@ -71,7 +71,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         <Certificates t={t.certs} />
       </main>
       <Contact t={t.contact} cvFile={t.hero.cvFile} />
-      <Footer email={EMAIL} />
+      <Footer email={EMAIL} subject={t.contact.direct.subject} />
       <Analytics />
     </ProfileProvider>
   );

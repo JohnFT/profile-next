@@ -342,7 +342,7 @@ export const es: Content = {
       text: "Diseñé la arquitectura front-end y lideré la UX de un portal de gestión de procesos de negocio (BPM). Trabajé con Angular 2 y C# en formularios dinámicos, reportes y seguimiento de procesos en tiempo real.",
       caption: "Formularios que cambian según el tipo de solicitud, seguimiento del proceso en vivo y los cinco productos de la suite Ophelia.",
       note: "Ilustración de las funcionalidades en las que trabajé.",
-      link: "Ver el producto actual en Digital Ware ↗",
+      link: "Ver el producto actual en Digital Ware ↗\uFE0E",
     },
     groups: [
       {
@@ -502,7 +502,7 @@ export const es: Content = {
           "Interfaz bilingüe y un recorrido de 10 minutos para revisores con un solo script",
         ],
         stack: en.apps.featured[0].stack,
-        links: [{ href: "https://github.com/JohnFT/northgate-cover", label: "Ver el código ↗" }],
+        links: [{ href: "https://github.com/JohnFT/northgate-cover", label: "Ver el código ↗\uFE0E" }],
         art: "northgate",
       },
       {
@@ -516,8 +516,8 @@ export const es: Content = {
         ],
         stack: en.apps.featured[1].stack,
         links: [
-          { href: "https://playdeck-web.onrender.com/", label: "Demo en vivo ↗", event: "abrir-demo" },
-          { href: "https://github.com/JohnFT/playdeck", label: "Ver el código ↗" },
+          { href: "https://playdeck-web.onrender.com/", label: "Demo en vivo ↗\uFE0E", event: "abrir-demo" },
+          { href: "https://github.com/JohnFT/playdeck", label: "Ver el código ↗\uFE0E" },
         ],
         image: { src: "playdeck.jpg", alt: "PlayDeck: el mapa de la aventura en la pantalla grande y el celular donde se une el público" },
         showcase: true,
@@ -689,7 +689,7 @@ export const es: Content = {
     none: "Sin resultados. Prueba otra palabra o limpia los filtros.",
     clear: "Limpiar filtros ↺",
     more: "Ver más ↓",
-    verify: "Ver credencial ↗",
+    verify: "Ver credencial ↗\uFE0E",
     close: "Cerrar",
     prev: "Certificado anterior",
     next: "Certificado siguiente",
@@ -714,10 +714,13 @@ export const es: Content = {
     direct: {
       title: "Hablemos directamente",
       text: "WhatsApp es la forma más rápida de contactarme. Si prefieres, envíame un correo.",
-      whatsapp: "Escríbeme por WhatsApp ↗",
+      whatsapp: "Escríbeme por WhatsApp",
       email: "Enviar un correo",
       greeting: "Hola John, vi tu portafolio y me gustaría hablar contigo.",
       subject: "Contacto desde tu portafolio",
+      copied: "Dirección copiada:",
+      address: "Mi dirección:",
+      app: "Usar mi app de correo",
     },
   },
 };

@@ -340,7 +340,7 @@ export const en: Content = {
       text: "I designed the front-end architecture and led UX for a business process management (BPM) portal. I worked across Angular 2 and C# on dynamic forms, reporting and real-time process tracking.",
       caption: "Dynamic forms that change with each request type, live process tracking, and the five products of the Ophelia suite.",
       note: "Illustration of the features I worked on.",
-      link: "View the current product at Digital Ware ↗",
+      link: "View the current product at Digital Ware ↗\uFE0E",
     },
     groups: [
       {
@@ -500,7 +500,7 @@ export const en: Content = {
           "Bilingual UI and a 10-minute reviewer tour with one script",
         ],
         stack: "Angular SSR · BFF · Java · Spring Boot · CQRS · PostgreSQL · Docker",
-        links: [{ href: "https://github.com/JohnFT/northgate-cover", label: "View the code ↗" }],
+        links: [{ href: "https://github.com/JohnFT/northgate-cover", label: "View the code ↗\uFE0E" }],
         art: "northgate",
       },
       {
@@ -514,8 +514,8 @@ export const en: Content = {
         ],
         stack: "Angular 22 SSR · NestJS · Socket.IO · TypeScript · Vitest · Playwright",
         links: [
-          { href: "https://playdeck-web.onrender.com/", label: "Live demo ↗", event: "abrir-demo" },
-          { href: "https://github.com/JohnFT/playdeck", label: "View the code ↗" },
+          { href: "https://playdeck-web.onrender.com/", label: "Live demo ↗\uFE0E", event: "abrir-demo" },
+          { href: "https://github.com/JohnFT/playdeck", label: "View the code ↗\uFE0E" },
         ],
         image: { src: "playdeck.jpg", alt: "PlayDeck: the adventure map on the big screen and the phone screen where the audience joins" },
         showcase: true,
@@ -643,7 +643,7 @@ export const en: Content = {
     none: "No matches. Try a different keyword or clear the filters.",
     clear: "Clear filters ↺",
     more: "Show more ↓",
-    verify: "View credential ↗",
+    verify: "View credential ↗\uFE0E",
     close: "Close",
     prev: "Previous certificate",
     next: "Next certificate",
@@ -668,10 +668,13 @@ export const en: Content = {
     direct: {
       title: "Talk to me directly",
       text: "WhatsApp is the fastest way to reach me. If you prefer, send me an email.",
-      whatsapp: "Message me on WhatsApp ↗",
+      whatsapp: "Message me on WhatsApp",
       email: "Send an email",
       greeting: "Hi John, I saw your portfolio and would like to talk with you.",
       subject: "Contact from your portfolio",
+      copied: "Address copied:",
+      address: "My address:",
+      app: "Use my email app instead",
     },
   },
 };

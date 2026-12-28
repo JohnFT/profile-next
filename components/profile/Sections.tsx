@@ -3,6 +3,7 @@ import type { Content, Chapter as ChapterText, Case } from "@/lib/profile/conten
 import { art } from "@/lib/profile/art";
 import { asset } from "@/lib/profile/asset";
 import { Fragment } from "react";
+import EmailLink from "./EmailLink";
 import { RawSvg } from "./Svg";
 
 const Svg = ({ k }: { k: string }) => <RawSvg src={art[k]} />;
@@ -270,12 +271,14 @@ export function Apps({ t }: { t: Content["apps"] }) {
   );
 }
 
-export function Footer({ email }: { email: string }) {
+export function Footer({ email, subject }: { email: string; subject: string }) {
   return (
     <footer>
       <a href="#story">↑ John Fonseca</a>
       <span>Bogotá, CO</span>
-      <a href={`mailto:${email}`}>Email ↗</a>
+      <EmailLink email={email} subject={subject}>
+        Email ↗&#xFE0E;
+      </EmailLink>
     </footer>
   );
 }
